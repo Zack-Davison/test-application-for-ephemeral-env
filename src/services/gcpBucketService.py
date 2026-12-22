@@ -16,7 +16,7 @@ def addTextFileToBucket(text: str, bucket: str, blobName: str) -> dict:
         client = storage.Client()
         bucket =  storage.Bucket(client, name=bucket)
         if not bucket.exists():
-            raise Exception("Bucket does not exist")
+            raise Exception("Bucket doesn't exist")
         blob = bucket.blob(blobName)
         if blob.exists():
             raise Exception("Blob already exists")
