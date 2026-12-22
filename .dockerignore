@@ -1,0 +1,16 @@
+build
+LICENSE
+README.md
+.git
+uv.lock
+__pycache__
+
+.gitignore
+
+
+# Python egg
+*.egg
+*.egg-info/
+.eggs/
+dist/
+build/
